@@ -46,9 +46,12 @@ export const competitors = [
 export const smartworks = {
   id: 'smartworks',
   name: 'Smartworks',
-  fullName: 'Smartworks Coworking Spaces Ltd',
+  fullName: 'Smartworks Coworking Spaces Limited',
   status: 'listed',
   ticker: 'BSE: SMARTWORKS',
+  hq: 'Gurugram',
+  founder: 'Neetish Sarda (Founder & MD)',
+  cofounder: 'Harsh Binani (Co-founder)',
   color: '#C9A84C',
   initial: 'S',
 };
@@ -175,7 +178,7 @@ export const concallAnalysis = {
   awfis: {
     'Q4 FY26': {
       callDate: 'May 8, 2026', duration: '72 min',
-      participants: 'Amit Ramani (CMD), Harsh Binani (CFO), 14 analysts',
+      participants: 'Amit Ramani (CMD), Sumit Lakhani (CEO), Sumit Rochlani (CFO), 14 analysts',
       tone: { overall: 'confident', opening: 'confident', guidance: 'cautious', qa: 'defensive' },
       toneChange: { qoq: 'Stable', yoy: 'Improved' },
       guidance: [
@@ -215,7 +218,7 @@ export const concallAnalysis = {
   wework: {
     'Q4 FY26': {
       callDate: 'May 12, 2026', duration: '58 min',
-      participants: 'Karan Virwani (CEO), Jayadev Sampath (CFO), 11 analysts',
+      participants: 'Karan Virwani (MD & CEO), Jayadev Sampath (CFO), 11 analysts',
       tone: { overall: 'aggressive', opening: 'aggressive', guidance: 'confident', qa: 'defensive' },
       toneChange: { qoq: 'Escalated', yoy: 'Major shift' },
       guidance: [
@@ -251,7 +254,7 @@ export const concallAnalysis = {
   indiqube: {
     'Q4 FY26': {
       callDate: 'May 15, 2026', duration: '48 min',
-      participants: 'Rishi Das (CEO), Meghna Agarwal (CFO), 8 analysts',
+      participants: 'Rishi Das (Chairman & CEO), Meghna Agarwal (Co-founder & Executive Director), 8 analysts',
       tone: { overall: 'confident', opening: 'confident', guidance: 'aggressive', qa: 'confident' },
       toneChange: { qoq: 'Improved', yoy: 'Improved' },
       guidance: [
