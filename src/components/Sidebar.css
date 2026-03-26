@@ -1,0 +1,18 @@
+.sidebar{width:var(--sidebar-width);min-height:100vh;background:var(--bg-surface);border-right:1px solid var(--border-subtle);display:flex;flex-direction:column;position:fixed;top:0;left:0;z-index:100}
+.sidebar-brand{padding:24px 24px 20px;border-bottom:1px solid var(--border-subtle)}
+.sidebar-logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:36px;height:36px;background:linear-gradient(135deg,var(--accent),var(--accent-dim));border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:18px;color:var(--bg-root);flex-shrink:0}
+.logo-text{display:flex;flex-direction:column}
+.logo-name{font-family:var(--font-display);font-size:20px;font-weight:600;color:var(--text-primary);letter-spacing:0.5px;line-height:1.1}
+.logo-tagline{font-size:10px;font-weight:500;color:var(--text-tertiary);text-transform:uppercase;letter-spacing:2px;margin-top:2px}
+.sidebar-nav{flex:1;padding:16px 12px;display:flex;flex-direction:column;gap:2px}
+.nav-section-label{font-size:10px;font-weight:600;color:var(--text-tertiary);text-transform:uppercase;letter-spacing:1.5px;padding:16px 12px 6px}
+.nav-item{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:var(--radius-md);cursor:pointer;transition:all 0.15s;color:var(--text-secondary);font-weight:450;font-size:13.5px;position:relative;text-decoration:none}
+.nav-item:hover{background:var(--bg-card);color:var(--text-primary)}
+.nav-item.active{background:var(--accent-bg-strong);color:var(--accent)}
+.nav-item.active::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:3px;height:20px;background:var(--accent);border-radius:0 2px 2px 0}
+.nav-icon{width:20px;height:20px;opacity:0.7;flex-shrink:0;display:flex;align-items:center}
+.nav-icon svg{width:20px;height:20px}
+.nav-item.active .nav-icon{opacity:1}
+.nav-badge{margin-left:auto;background:var(--accent-bg-strong);color:var(--accent);font-size:11px;font-weight:600;padding:2px 7px;border-radius:10px;font-family:var(--font-mono)}
+.sidebar-footer{padding:16px 12px;border-top:1px solid var(--border-subtle)}
